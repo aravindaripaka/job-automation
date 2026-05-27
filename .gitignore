@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+output/resumes/
+*.pdf
+*.tex
+token.json
+credentials.json
+.env

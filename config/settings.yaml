@@ -1,0 +1,80 @@
+# ─── Job Search Settings ─────────────────────────────────────────────────────
+job_search:
+  roles:
+    - "Software Engineer"
+    - "SWE"
+    - "Site Reliability Engineer"
+    - "SRE"
+    - "Machine Learning Engineer"
+    - "ML Engineer"
+    - "Product Manager"
+    - "APM"
+    - "Associate Product Manager"
+  keywords:
+    - "entry level"
+    - "junior"
+    - "new grad"
+    - "0-2 years"
+    - "1-2 years"
+    - "2 years experience"
+  location: "United States"
+  remote: true
+  max_experience_years: 2
+  results_per_role: 25
+
+# ─── Target Companies (for career page scraping) ─────────────────────────────
+target_companies:
+  - name: "Google"
+    careers_url: "https://careers.google.com/jobs/results/?q={role}"
+  - name: "Microsoft"
+    careers_url: "https://jobs.microsoft.com/en/search?q={role}&exp=Experienced+professionals"
+  - name: "Meta"
+    careers_url: "https://www.metacareers.com/jobs?q={role}"
+  - name: "Apple"
+    careers_url: "https://jobs.apple.com/en-us/search?search={role}"
+  - name: "Amazon"
+    careers_url: "https://www.amazon.jobs/en/search?base_query={role}"
+  - name: "Stripe"
+    careers_url: "https://stripe.com/jobs/search?q={role}"
+  - name: "Airbnb"
+    careers_url: "https://careers.airbnb.com/positions/?search={role}"
+  - name: "Uber"
+    careers_url: "https://www.uber.com/global/en/careers/list/?query={role}"
+  - name: "Lyft"
+    careers_url: "https://www.lyft.com/careers?search={role}"
+  - name: "Databricks"
+    careers_url: "https://www.databricks.com/company/careers/open-positions?department=&location=&search={role}"
+
+# ─── LinkedIn Settings ────────────────────────────────────────────────────────
+linkedin:
+  email: ""           # set via LINKEDIN_EMAIL env var or fill here
+  password: ""        # set via LINKEDIN_PASSWORD env var or fill here
+  easy_apply_only: true
+  date_posted: "past_week"   # past_24_hours | past_week | past_month
+
+# ─── Email Settings ───────────────────────────────────────────────────────────
+email:
+  email_address: ""   # set via EMAIL_ADDRESS env var or fill here
+  email_password: ""  # set via EMAIL_PASSWORD env var or fill here
+  your_name: "Aravind Aripaka"
+  daily_email_limit: 20
+  hunter_api_key: "" # set via HUNTER_API_KEY env var or fill here
+
+# ─── GitHub Models (free with GitHub Student Pack) ───────────────────────────
+# Token: github.com → Settings → Developer Settings → Personal Access Tokens
+# Scope needed: models:read  (or use a classic token)
+github_models:
+  token: ""            # set here OR export GIT_TOKEN=... in your shell
+  model: "gpt-4o-mini" # gpt-4o-mini is free; gpt-4o for best quality
+
+# ─── Your Profile ─────────────────────────────────────────────────────────────
+profile:
+  resume_path: "/workspaces/job-automation/resume/Aravind_Aripaka_Resume.pdf"
+  github: "https://github.com/aravind-aripaka"
+  linkedin_profile: "https://linkedin.com/in/aravind-aripaka"
+  portfolio: ""
+  phone: "716-446-6013"
+  city: "Keller"
+  zip: "76248"
+  work_auth: "Yes"
+  require_sponsor: "No"
